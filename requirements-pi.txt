@@ -1,0 +1,2 @@
+-r requirements.txt
+# Install Raspberry Pi camera/GPIO packages separately for the selected OS and hardware.
