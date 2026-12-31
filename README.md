@@ -1,6 +1,6 @@
 # Digital 3D Model of a Dental Cast
 
-This is a simple final-year engineering prototype that demonstrates the basic idea of laser-line scanning. It contains an offline image-processing pipeline and two synthetic examples: a rectangular eraser and a simple U-shaped dental aligner tray. The generated examples are software simulations; they were not scanned using the original Raspberry Pi hardware.
+This is a simple final-year engineering prototype that demonstrates the basic idea of laser-line scanning. It contains an offline image-processing pipeline and two synthetic examples: a rectangular eraser and a simple U-shaped dental aligner tray. 
 
 ## Project objectives
 
